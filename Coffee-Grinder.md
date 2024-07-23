@@ -1,4 +1,4 @@
-> This page is up-to-date with Version [3.0](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/releases/tag/v1.20.1-3.0-LTS)
+> This page's content is specific to Pluto's Coffee Mod
 
 ## Obtaining
 
