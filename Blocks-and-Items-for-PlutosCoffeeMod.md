@@ -1,3 +1,5 @@
+> The Contents of this Page only apply to [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)
+
 The following is a complete list of the blocks and items the coffee mod adds, as well as links to their pages if they have them.
 
 - [Coffee Cherry / Coffea Plant](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Cherry)
