@@ -1,7 +1,3 @@
-> The contents of this page apply to all "Pluto's Drinks" mods
-
-> This page is  up-to-date with Version [3.0](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/releases/tag/v1.20.1%2B3.0-LTS)
-
 Another way to customize your drinks is to add things to it.  This can be done with a [Drink Workstation](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Workstation).
 
 To craft a drink workstation, all you need is 2 stone blocks and 2 of any planks.
