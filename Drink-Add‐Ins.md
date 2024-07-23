@@ -82,7 +82,7 @@ Diamonds have no actual effect on the drink they are added to, however the playe
 Like Diamonds, netherite has no actual effect on the drink other than granting an advancement to the player.
 
 ## Creating Custom Additions
-> *Main Article: [Data-Driven Additions](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Data-Driven-Additions)*
+> *Main Article: [How to Create Custom Additions](https://github.com/pluto7073/PlutosDrinksAPI/wiki/How-to-Create-Custom-Additions)*
 
 Custom drink additions can be added using datapacks.
 
