@@ -13,9 +13,9 @@ The following is a complete list of the blocks and items the coffee mod adds, as
 - [Ground Dark Roast](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Grinding-Coffee)
 - [Ground Espresso Roast](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Grinding-Coffee)
 - Used Coffee Grounds
-- [Caramel](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Add-Ins#caramel)
-- [Mocha Syrup](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Add-Ins#mocha-syrup)
-- [Milk Bottle](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Add-Ins#milk)
+- [Caramel](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Add%E2%80%90Ins#caramel-plutos-coffee-mod)
+- [Mocha Syrup](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Add%E2%80%90Ins#mocha-syrup-plutos-coffee-mod)
+- [Milk Bottle](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Add%E2%80%90Ins#milk)
 - Brewed Coffee
 - Espresso Shot
 - Latte
