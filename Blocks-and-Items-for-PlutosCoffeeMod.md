@@ -1,4 +1,4 @@
-> The Contents of this Page only apply to [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)
+> *The contents of this page are specific to [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)*
 
 The following is a complete list of the blocks and items the coffee mod adds, as well as links to their pages if they have them.
 
@@ -19,7 +19,6 @@ The following is a complete list of the blocks and items the coffee mod adds, as
 - Brewed Coffee
 - Espresso Shot
 - Latte
-- [Coffee Workstation](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Workstation)
 - [Coffee Brewer](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Brewer)
 - [Coffee Grinder](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Grinder)
 - Espresso Machine
