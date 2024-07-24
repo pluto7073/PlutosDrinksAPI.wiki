@@ -1,4 +1,4 @@
-> This page is up-to-date with Version [3.0](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/releases/tag/v1.20.1-3.0-LTS)
+> *The contents of this page are specific to [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)*
 
 Use the [Coffee Grinder](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Grinder) to grind your coffee with the most efficiency.
 
