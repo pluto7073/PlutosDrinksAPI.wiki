@@ -1,4 +1,4 @@
-> This page is up-to-date with Version [3.0](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/releases/tag/v1.20.1-3.0-LTS)
+> *The contents of this page are specific to [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)*
 
 Roasting coffee beans is pretty easy.  After you have gotten the beans out of the coffee cherry, then just pop them in the furnace.
 After it is done, you will get a Light Roast Bean.  To get darker roasts, just put the beans in the furnace again. The darkest you can get is an Espresso Bean, obtained by roasting a Dark Roast Bean.
