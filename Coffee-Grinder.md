@@ -1,4 +1,4 @@
-> This page's content is specific to Pluto's Coffee Mod
+> *The contents of this page are specific to [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)*
 
 ## Obtaining
 
