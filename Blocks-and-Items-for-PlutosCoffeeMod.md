@@ -4,14 +4,16 @@ The following is a complete list of the blocks and items the coffee mod adds, as
 
 - [Coffee Cherry / Coffea Plant](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Coffee-Cherry)
 - Coffee Bean
-- [Light Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roasting-the-Coffee-Beans)
-- [Medium Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roasting-the-Coffee-Beans)
-- [Dark Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roasting-the-Coffee-Beans)
-- [Espresso Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roasting-the-Coffee-Beans)
+- [Light Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roast-Coffee-Beans)
+- [Medium Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roast-Coffee-Beans)
+- [Dark Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roast-Coffee-Beans)
+- [Espresso Roast Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roast-Coffee-Beans)
+- [Decaffeinated Coffee Bean](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Roast-Coffee-Beans)
 - [Ground Light Roast](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Grinding-Coffee)
 - [Ground Medium Roast](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Grinding-Coffee)
 - [Ground Dark Roast](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Grinding-Coffee)
 - [Ground Espresso Roast](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Grinding-Coffee)
+- [Ground Decaf](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Grinding-Coffee)
 - Used Coffee Grounds
 - [Caramel](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Add%E2%80%90Ins#caramel-plutos-coffee-mod)
 - [Mocha Syrup](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Add%E2%80%90Ins#mocha-syrup-plutos-coffee-mod)
