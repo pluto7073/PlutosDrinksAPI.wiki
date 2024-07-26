@@ -1,4 +1,4 @@
-This guide will show you how to add custom additions to PDAPI using datapacks.  This is a simple 3 step process.  This tutorial assumes you already have a base datapack created.  If not, follow [this tutorial](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack) to create one.
+This guide will show you how to add custom additions to PDAPI using datapacks.  This is a simple 3 step process.  This tutorial assumes you already have a base datapack created and a basic understanding of JSON files and how datapacks work.  If not, follow [this tutorial](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack) to create one.
 
 # Step 1 - Creating the Add-In Data
 
