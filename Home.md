@@ -11,3 +11,9 @@ Pluto's Drinks is a series of mods that add several different drinks to the game
 
 - Tea Time
 - The Art of Bartending
+
+### Key Pages
+- [Drink Workstation](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Workstation)
+- [List of Drink Additions](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Add%E2%80%90Ins#list-of-additions)
+- [What can I use as a drink??](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Valid-Drink-Bases)
+- [How to Create Custom Drink Additions](https://github.com/pluto7073/PlutosDrinksAPI/wiki/How-to-Create-Custom-Additions)
