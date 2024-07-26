@@ -31,7 +31,7 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 <details>
 <summary> View </summary>
 
-For this example, we will be creating an addition for when you add magma cream to a drink.  We want this to tint the drink orange when added so we will be using the basic red color, whos color code is `16711680`.  Since all we need is a custom color, the file for this addition is very simple. 
+For this example, we will be creating an addition for when you add magma cream to a drink.  We want this to tint the drink red when added so we will be using the basic red color, whos color code is `16711680`.  Since all we need is a custom color, the file for this addition is very simple. 
 
 `data/example/drink_additions/magma_cream.json`
 
