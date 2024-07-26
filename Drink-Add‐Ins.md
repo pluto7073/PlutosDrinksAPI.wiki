@@ -55,6 +55,10 @@ Blonde | 85mg
 Regular | 75mg
 Decaf | 2mg
 
+### Tea Bags (TeaTime AND PlutosCoffee)
+
+Tea Bags from TeaTime can be added to Lattes from PlutosCoffee to create a Tea Latte.  This will give the drinker the same effects as drinking a brewed tea of the same tea type.
+
 ### Ice
 
 Adding a block of ice to adrink will cause it to become iced, which grants the drinker 10 seconds of `Fire Resistance II` upon consumption.
