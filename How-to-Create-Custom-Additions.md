@@ -12,7 +12,8 @@ Create a new `.json` file, the name of this will be the id of your addition so c
    "changesColor": false,
    "color": 0,
    "onDrinkActions": [],
-   "weight": 0
+   "weight": 0,
+   "name": "Example Name"
 }
 ```
 
@@ -26,19 +27,22 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 
 `weight`: The modification weight of **this specific** add-in.  Higher values are loaded later.  Basically, if one datapack specifies a drink addition, lets say `namespace:water`, and a second datapack also specifies that exact addition (the namespace and filename have to be exactly the same) then the one with the larger weight is used. (Default: `0`)
 
+`name`: The custom name that will be given to the addition.  This can be done either in the JSON file or in a resource pack by editing the translations file.  The base translation key for drink additions is `drink_addition.namespace.name_of_addition_file`.  If you would like for the tooltip of a drink to show the correct amount of an addition that has been added to a drink, (e.g. `- Mocha Syrup x2`) then `x%1$s` must be added to the end of the custom name.
+
 ## Step 1 Example
 
 <details>
 <summary> View </summary>
 
-For this example, we will be creating an addition for when you add magma cream to a drink.  We want this to tint the drink red when added so we will be using the basic red color, whos color code is `16711680`.  Since all we need is a custom color, the file for this addition is very simple. 
+For this example, we will be creating an addition for when you add magma cream to a drink.  We want this to tint the drink red when added so we will be using the basic red color, whos color code is `16711680`.  Since all we need is a custom color, the file for this addition is very simple.  If I wanted to add local translations for this addition, I could use the translation key `drink_addition.example.magma_cream` in the language files, but to make things easy I will be adding the name directly in the JSON file.
 
 `data/example/drink_additions/magma_cream.json`
 
 ```json
 {
    "changesColor": true,
-   "color": 16711680
+   "color": 16711680,
+   "name": "Magma Cream x%1$s"
 }
 ```
 
@@ -116,11 +120,11 @@ This action teleports the user as if having just eaten a chorus fruit.
 
 Continuing with our previous example, we can make it so that when magma cream is added to a drink, it can give the user Fire Resistance.  We can add an `onDrinkAction` that applies Fire Resistance II to the player for 30 seconds.  This would make the options for the action as follows. 
 
-`effect`: `minecraft:fire_resistance` - The ID for Fire Resistance
+`"effect": "minecraft:fire_resistance"` - The ID for Fire Resistance
 
-`duration`: `600` - 30 seconds * 20 ticks/second = 600 ticks
+`"duration": 600` - 30 seconds * 20 ticks/second = 600 ticks
 
-`amplifier`: `1` - Amplifiers start at 0 and each increasing amplifier increases the level of the effect by 1, getting us Fire Resistance II.
+`"amplifier": 1` - Amplifiers start at 0 and each increasing amplifier increases the level of the effect by 1, getting us Fire Resistance II.
 
 This is our addition file so far:
 
@@ -130,6 +134,7 @@ This is our addition file so far:
 {
    "changesColor": true,
    "color": 16711680,
+   "name": "Magma Cream x%1$s",
    "onDrinkActions": [
       {
          "type": "pdapi:apply_status_effect",
