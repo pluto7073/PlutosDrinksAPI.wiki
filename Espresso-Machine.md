@@ -1,14 +1,14 @@
 > *The contents of this page are specific to [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)*
 
 
-An **Espresso Machine** is a block used for pulling shots of espresso and steaming milk using water as fuel.
+
+An **Espresso Machine** is a block used for pulling shots of espresso and steaming milk.
 
 ## Obtaining
-
 ### Breaking
 An Espresso Machine can be obtained using any pickaxe.  It will not drop anything when mined without a pickaxe, excluding any items inside.
 
-Block | **Coffee Brewer** 
+Block | **Espresso Machine** 
 |---|---|
 Hardness | 0.5 
 Tool | [<img src="https://minecraft.wiki/images/ItemSprite_wooden-pickaxe.png?b638a"/>](https://minecraft.wiki/w/Pickaxe)
@@ -27,15 +27,23 @@ Default | 2.5
 
 Ingredients | Crafting Recipe
 ---|---
-[Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) + [Paper](https://minecraft.wiki/w/Paper) + <br>[Bucket](https://minecraft.wiki/w/Bucket) + [Iron Block](https://minecraft.wiki/w/Iron_Block)| <img src="https://github.com/pluto7073/PlutosCoffeeMod-Fabric/blob/master/images/new/Espresso_machine_small.png?raw=true" width=300/>
+[Block of Iron](https://minecraft.wiki/w/Block_of_Iron) + [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) + [Paper](https://minecraft.wiki/w/Paper) + [Bucket](https://minecraft.wiki/w/Bucket) | <img src="https://github.com/pluto7073/PlutosCoffeeMod-Fabric/blob/master/images/new/Espresso_machine_small.png?raw=true" width=300>
 
 ## Usage
-> *Main Article: [Making Lattes](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Making-Lattes)*
 
-Espresso Machines are used for pulling shots of espresso and steaming milk.  The interface can be opened by pressing **use** on it.
+An **Espresso Machine** is used for pulling shots of Espresso and steaming milk into Lattes.
 
-Espresso Machines need a source of water as fuel.  You can use a bucket of water to fill the water storage completely, or any potion/splash potion/lingering potion to fill it by 1/4.  
+Espresso Machines require water to function, and each machine can store up to 1000mB of water at once.  Pulling shots of espresso requires 50mB of water, and Steaming milk requires 25mB of water.  Water can be added in 2 different ways, either by placing water-containing items (Water Bucket, Water Bottle) in the first slot of the Espresso Machine menu, or by using Pipes from mods such as Create or Ad-Astra to supply the machine with a constant source of water.
 
-The espresso machine pulls 1-2 shots at once, depending on the amount of glass bottles in the bottom two slots.  Each time shots are pulled, whether one or two, 50mb of water will be used.  Each time milk is steamed, 25mb of water are used.  Each bucket of water counts as 1000mb, and each potion/water bottle counts as 250mb.  
+### Espresso
 
-In order for espresso to start pulling, There needs to be at least 2 coffee grounds in the input slot (either Blonde, Espresso, or Decaf), space for at least 2 more items in the trash slot, at least 50mb of water, and at least one glass bottle in the bottom slots of the machine.
+Pulling shots of espresso requires 2 grounds.  You can use either Light Roast Grounds, Espresso Grounds, or Decaf Grounds, each will result in a different kind of espresso shot.  Any time espresso shots are pulled, Used Coffee Grounds will be dispensed in the empty slot.  If this slot is full, espresso cannot be pulled.  These used coffee grounds can be placed in a Composter.  Espresso will only be pulled either of the result slots if the result slot contains a glass bottle.  This means that you can pull one shot at a time, however the same amount of grounds and water are used either way.  Pulling espresso will consume 50mB of water
+
+
+### Milk Steaming
+
+To Steam Milk, place a milk bottle in to the rightmost slot in the menu.  As long is there's enough water in the Machine, the milk will start to steam.  You can see the progress in the bar that will start filling up.  Once the bar turns green, the Milk bottle will change into the Latte item and can be removed and crafted into a Latte.  Be careful though, because if the bar gets too full, it will turn red and the latte will be burnt, which upon drinking will deal 2 fire damage (1 heart).  Steaming milk consumes 25mB of water.
+
+### Lattes
+
+Espresso and other Additions can be added to steamed milk to create Lattes.
