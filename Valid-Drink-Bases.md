@@ -11,7 +11,8 @@ This is a list of all items that qualify as drinks.
 - Brewed Tea
 
 ### The Art of Bartending
-- Beer
+- Glass/Bottle of Beer
 - Glass of Red/White Wine
+- Glass of Dry/Sweet Vermouth
 - Glass of Absinthe
-- Glass Bottle (Turns into Mixed Drink)
+- Cocktail Glass (Turns into Mixed Drink)
