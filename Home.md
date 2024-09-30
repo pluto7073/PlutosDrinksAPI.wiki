@@ -6,11 +6,11 @@ Pluto's Drinks is a series of mods that add several different drinks to the game
 
 - [Pluto's Drinks API](https://modrinth.com/mod/pdapi)
 - [Pluto's Coffee Mod](https://modrinth.com/mod/plutos-coffee-mod)
+- [The Art of Bartending](https://modrinth.com/mod/bartending)
 
 ### Coming Soon
 
 - Tea Time
-- The Art of Bartending
 
 ### Key Pages
 - [Drink Workstation](https://github.com/pluto7073/PlutosDrinksAPI/wiki/Drink-Workstation)
