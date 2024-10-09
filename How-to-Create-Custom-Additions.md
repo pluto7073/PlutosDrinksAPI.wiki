@@ -8,7 +8,9 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 
 ```json
 {
-   "caffeine": 0,
+   "chemicals": {
+      "caffeine": 0
+   },
    "changesColor": false,
    "color": 0,
    "onDrinkActions": [],
@@ -17,7 +19,8 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 }
 ```
 
-`caffeine`: The amount of caffeine in mg that this addition adds to the drink (Default: `0`)
+`chemicals`: An object containing the amounts of each chemical that the addition adds.  Any chemicals left out will default to zero. (Defaults to empty)
+> Note: In the base mod the only chemical is caffeine, however mods can add new chemicals, for example The Art of Bartending adds `alcohol`
 
 `changesColor`: Whether or not the add-in should change the color of the drink it is added to (Default: `false`)
 
@@ -50,7 +53,7 @@ For this example, we will be creating an addition for when you add magma cream t
 
 # Step 2 - Adding OnDrinkActions
 
-Unless you want your add-in to be completely cosmetic, then you should probably add some actions.  These are added in the `onDrinkActions` array in the add-in file.  To add an action to your addition, first add a new object to the actions array.  In this object, specify the `type` for the action, as well as any extra options needed depending on the type.  Below is a preset list of action templates and their additional options to use.  Unlike the base options for a drink addition, **all** options for an action are required.
+Unless you want your add-in to be completely cosmetic, then you should probably add some actions.  These are added in the `onDrinkActions` array in the add-in file.  To add an action to your addition, first add a new object to the actions array.  In this object, specify the `type` for the action, as well as any extra options needed depending on the type.  Below is a preset list of action templates and their additional options to use.  Unlike the base options for a drink addition, **all** options for an action are required unless specified.
 
 <details>
 <summary> Apply Effects </summary>
@@ -98,7 +101,9 @@ This action restores the specified amount of hunger and saturation to the user (
 
 Id: `pdapi:clear_harmful_effects`
 
-This clears any harmful effects from the user.  No other options are needed
+This clears any harmful effects from the user.
+
+`limit`: **Optional** The maximum amount of effects to clear. `-1` means all harmful effects.  (Defaults to `-1`)
 
 </details>
 
@@ -110,6 +115,25 @@ Id: `pdapi:chorus_teleport`
 This action teleports the user as if having just eaten a chorus fruit.
 
 `maxRadius`: The maximum radius in which the drinker can be teleported
+
+</details>
+
+<details>
+<summary> Apply Effects in Radius </summary>
+
+Id: `pdapi:apply_effect_radius`
+
+This action applies an effect to every living entity in the radius
+
+`radius`: The radius in blocks to apply the effect
+
+`includeDrinker`: Whether the person who drank the drink should receive the effect as well
+
+`effect`: The ID of the effect to apply
+
+`duration`: The duration in ticks of the effect
+
+`amplifier`: The amplifier of the effect
 
 </details>
 
