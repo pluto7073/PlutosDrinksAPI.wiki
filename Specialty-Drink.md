@@ -191,6 +191,20 @@ Extra Effects:
 
 </details>
 
+## Specialty Drink Types
+
+### pdapi:specialty_drink
+
+The default kind of specialty drink, this is also the value of `type` if not specified.
+
+### teatime:tea_base_specialty_drink
+
+In this type, the `base` parameter is replaced with `tea`, which takes in the ID of a tea type.  This kind of drink always has Brewed Tea as a base, and in order to craft this kind of drink it requires that the tea type match exactly.
+
+### plutoscoffee:brewed_coffee_specialty_drink (unreleased)
+
+In this type, the `base` parameter is replaced with `coffeeType`, and takes in the ID of a coffee type.  Similar to the above one this always has Brewed Coffee as a base, and the coffee type must match exactly
+
 
 # Creating Custom Specialty Drinks
 
