@@ -8,8 +8,8 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 
 ```json
 {
-   "caffeine": 0,
-   "alcohol": 0,
+   "pdapi:caffeine": 0,
+   "bartending:alcohol": 0,
    "changesColor": false,
    "color": 0,
    "onDrinkActions": [],
@@ -18,9 +18,9 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 }
 ```
 
-`caffeine`: The amount of caffeine in the drink (Defaults to `0`)
+`pdapi:caffeine`: The amount of caffeine in the drink (Defaults to `0`)
 
-`alcohol`: The amount of alcohol in the drink (Defaults to `0`) (`The Art of Bartending` Only)
+`bartending:alcohol`: The amount of alcohol in the drink (Defaults to `0`) (`The Art of Bartending` Only)
 
 > Note: Other mods can add their own chemicals.  These are specified in the file in the same way as caffeine and alcohol.
 
@@ -41,8 +41,8 @@ In the 1.20.4 version of the mod caffeine (and other chemicals) are now defined 
 ```json
 {
    "chemicals": {
-      "caffeine": 0,
-      "alcohol": 0
+      "pdapi:caffeine": 0,
+      "bartending:alcohol": 0
    },
    [...]
 }
