@@ -219,8 +219,8 @@ Create a new `.json` file in this folder.  The name of this file is the ID of yo
   "type": "pdapi:specialty_drink",
   "base": "pdapi:example_drink",
   "additions": [],
-  "caffeine": 0,
-  "alcohol": 0,
+  "pdapi:caffeine": 0,
+  "bartending:alcohol": 0,
   "color": 0,
   "onDrinkActions": [],
   "name": "Example Name"
@@ -233,9 +233,9 @@ Create a new `.json` file in this folder.  The name of this file is the ID of yo
 
 `additions`: A list of steps to get this drink. This should be a list of IDs of each addition.  (E.G. `"additions": ["pdapi:ice", "pdapi:sugar"]`
 
-`caffeine`: The amount of caffeine in the drink (Defaults to `0` and can be omitted)
+`pdapi:caffeine`: The amount of caffeine in the drink (Defaults to `0` and can be omitted)
 
-`alcohol`: The amount of alcohol in the drink (Defaults to `0` and can be omitted)
+`bartending:alcohol`: The amount of alcohol in the drink (Defaults to `0` and can be omitted)
 
 > Note: Other mods can add their own chemicals. These are specified in the file in the same way as caffeine and alcohol and each can be left out.
 
@@ -254,9 +254,9 @@ In the 1.20.4 version of the mod, caffeine (and other chemicals) are now defined
 ```json
 {
    "chemicals": {
-      "caffeine": 0,
-      "alcohol": 0,
-      "other_chemical_added_by_mod": 0
+      "pdapi:caffeine": 0,
+      "bartending:alcohol": 0,
+      "example:other_chemical_added_by_mod": 0
    },
    [...]
 }
@@ -276,7 +276,7 @@ For this example, we will be creating a drink using a Glass of Red Wine from `ba
       "pdapi:glow_berries",
       "pdapi:chorus_fruit"
    ],
-   "alcohol": 14, // Theres about 14g of Alcohol in 1 glass of wine in TAOB
+   "bartending:alcohol": 14, // Theres about 14g of Alcohol in 1 glass of wine in TAOB
    "color": 11743532, // The Minecraft Red Dye color
    "onDrinkActions": [
       { // These first two actions just add the actions for Chorus Fruit and Glow Berries
