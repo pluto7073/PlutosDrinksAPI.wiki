@@ -1,4 +1,4 @@
-This is a list of all items that qualify as drinks.
+This is a list of all items that qualify as drinks, sorted by what mod adds them as valid drinks.
 
 ### PDAPI
 - Any Specialty Drink
@@ -12,7 +12,12 @@ This is a list of all items that qualify as drinks.
 
 ### The Art of Bartending
 - Glass/Bottle of Beer
-- Glass of Red/White Wine
-- Glass of Dry/Sweet Vermouth
+- Glass of Wine
+- Glass of Vermouth
 - Glass of Absinthe
-- Cocktail Glass (Turns into Mixed Drink)
+- Cocktail Glass
+- Wine Glass
+- Short Glass
+- Tall Glass
+- Glass Bottle
+- Mixed Drink
