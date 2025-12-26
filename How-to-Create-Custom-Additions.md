@@ -8,8 +8,10 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 
 ```json
 {
-   "pdapi:caffeine": 0,
-   "bartending:alcohol": 0,
+   "chemicals": {
+      "pdapi:caffeine": 0,
+      "bartending:alcohol": 0
+   }
    "changesColor": false,
    "color": 0,
    "onDrinkActions": [],
@@ -17,10 +19,11 @@ Create a new `.json` file, the name of this will be the id of your addition so c
    "name": "Example Name"
 }
 ```
+`chemicals`: An object containing all of the chemicals in the addition (defaults to a map of every chemical at zero, only chemicals not at 0 need to be specified)
 
-`pdapi:caffeine`: The amount of caffeine in the drink (Defaults to `0`)
+- `pdapi:caffeine`: The amount of caffeine in the drink (Defaults to `0`)
 
-`bartending:alcohol`: The amount of alcohol in the drink (Defaults to `0`) (`The Art of Bartending` Only)
+- `bartending:alcohol`: The amount of alcohol in the drink (Defaults to `0`) (`The Art of Bartending` Only)
 
 > Note: Other mods can add their own chemicals.  These are specified in the file in the same way as caffeine and alcohol.
 
@@ -33,22 +36,6 @@ Create a new `.json` file, the name of this will be the id of your addition so c
 `weight`: The modification weight of **this specific** add-in.  Higher values are loaded later.  Basically, if one datapack specifies a drink addition, lets say `namespace:water`, and a second datapack also specifies that exact addition (the namespace and filename have to be exactly the same) then the one with the larger weight is used. (Default: `0`)
 
 `name`: The custom name that will be given to the addition.  This can be done either in the JSON file or in a resource pack by editing the translations file.  The base translation key for drink additions is `drink_addition.namespace.name_of_addition_file`.  If you would like for the tooltip of a drink to show the correct amount of an addition that has been added to a drink, (e.g. `- Mocha Syrup x2`) then `x%1$s` must be added to the end of the custom name.
-
-### 1.20.4+ Syntax Changes
-
-In the 1.20.4 version of the mod caffeine (and other chemicals) are now defined in a specific section of the `json` file rather than the main part.
-
-```json
-{
-   "chemicals": {
-      "pdapi:caffeine": 0,
-      "bartending:alcohol": 0
-   },
-   [...]
-}
-```
-
-This defaults to an empty object, meaning it can be safely left out if you don't want any chemicals in your drink.  Any chemicals that aren't specified in this object will default to `0`, meaning you only have to specify the ones you want.
 
 ## Step 1 Example
 
