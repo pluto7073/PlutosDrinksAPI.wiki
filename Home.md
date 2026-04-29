@@ -1,6 +1,6 @@
 > [\!WARNING]
 >
-> This wiki is out of date.  Visit the new Pluto's Drinks Wiki [here](https://plutonia.xyz/wiki/plutosdrinks)
+> *This wiki is out of date.  Visit the new Pluto's Drinks Wiki [here](https://www.plutonia.xyz/wiki/plutosdrinks)*
 # Welcome to the official Pluto's Drinks Wiki
 
 Pluto's Drinks is a series of mods that add several different drinks to the game.  This wiki will guide you through it all.  Each wiki page contains a notice saying which mods the page's content is specific to.
